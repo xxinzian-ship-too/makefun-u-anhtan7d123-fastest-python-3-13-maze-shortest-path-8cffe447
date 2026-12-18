@@ -18,4 +18,13 @@
 
 # Fastest Python 3.13 Maze Shortest-Path Solver
 
-Entry for make.fun `u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447` ($2.01 pool, closes 2026-12-21 22:00 Beijing). Bidirectional BFS on bytes, multi-maze files split on empty lines; /input->/output with stdin fallback.
+Entry for the make.fun bounty
+`u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447`.
+
+`main.py` reads the mazes from `/input/<id>.in` and writes one
+answer per maze to `/output/<id>.out`: the fewest 4-directional
+moves from `S` to `E`, or `-1` when unreachable.
+
+Method: bidirectional breadth-first search over the raw bytes of
+each maze, always expanding the smaller frontier, with flat
+distance arrays and no per-cell objects.  Standard library only.
